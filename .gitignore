@@ -2,3 +2,5 @@
 *.parquet
 *.duckdb
 *.duckdb.wal
+author_files/
+*.pkl
